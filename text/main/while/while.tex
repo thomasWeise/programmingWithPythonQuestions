@@ -49,7 +49,7 @@ Do not use any text formatting or conversion routines. %
 Use a \pythonil{while} loop to do the necessary computation.%
 %
 }{%
-Die variable \pythonil{my_num} speicher eine positive \pythonil{int}-Zahl. %
+Die Variable \pythonil{my_num} speichert eine positive \pythonil{int}-Zahl. %
 Schreiben Sie den Kode, um \pythonil{my_num} als \emph{Binärzahl} auszugeben, also als Sequence von \texttt{0}en und \texttt{1}en. %
 Benutzen Sie keine Textformatierungsfunktionen oder Konvertierungsfunktionen. %
 Benutzen Sie eine \pythonil{while}-Schleife für die notwendigen Berechnungen.%
@@ -100,7 +100,7 @@ Write \python\ code that counts the number of years you have to wait until there
 %
 }{%
 Ihr Bankkonto bei der \emph{Bank of Python} hat \pythonil{money = 20_000}~RMB. %
-Jedes Jahr beommen Sie \pythonil{interest}\%~Zinsen.
+Jedes Jahr bekommen Sie \pythonil{interest}\%~Zinsen.
 Also nach einem Jahr haben Sie $\left\lfloor(1+\pythonil{interest}/100)\pythonil{money}\right\rfloor$~RMB.
 Beachten Sie dass $\lfloor M\rfloor$ bedeutet, das zur nächsten Ganzzahl kleiner oder gleich~$M$ (ab)gerundet wird.
 Schreiben Sie \python-Kode der die Anzahl von Jahren zählt, die Sie warten müssen, bis $100\decSep0000$~(=~100万)~RMB in Ihrem Konto sind~(wenn Sie weder Geld einzahlen noch abheben).%
@@ -112,9 +112,9 @@ Schreiben Sie \python-Kode der die Anzahl von Jahren zählt, die Sie warten müs
 \gitLoadPython{while_04}{}{questions/while_04.py}{}%
 \listingPython{while_04}{The program \programUrl{while_04}}%
 \qENDE{%
-Change \programUrl{while_03} by converting the \pythonilIdx{while} loop into a \pythonilIdx{for} loop using \pythonilIdx{enumerate}.%
+Change \programUrl{while_04} by converting the \pythonilIdx{while} loop into a \pythonilIdx{for} loop using \pythonilIdx{enumerate}.%
 }{%
-Ändern Sie \programUrl{while_03}, in dem Sie die \pythonilIdx{while}-Schleife in eine \pythonilIdx{for}-Schleife, die \pythonilIdx{enumerate} benutzt, umwandeln.
+Ändern Sie \programUrl{while_04}, in dem Sie die \pythonilIdx{while}-Schleife in eine \pythonilIdx{for}-Schleife, die \pythonilIdx{enumerate} benutzt, umwandeln.
 }%
 \end{question}%
 %
@@ -145,7 +145,7 @@ For each week, the program should print the number of beetles and their volume.
 In \cref{exec:while_02} above, you can see an example output for an example setup.%
 %
 }{%
-Sie kaufem \pythonil{n} Käfer und tun sie in eine Box mit Volumen~$\pythonil{box}\text{cm}^3$.
+Sie kaufen \pythonil{n} Käfer und tun sie in eine Box mit Volumen~$\pythonil{box}\text{cm}^3$.
 Jeder Käfer hat ein Volumen von~$\pythonil{b}\text{cm}3$.
 Die Käfer vermehren sich mit einer Rate~$\pythonil{r}$ pro Woche, also nach einer Woche haben Sie~$\lfloor \pythonil{n}(1+\pythonil{r})\rfloor$ Käfer, und so weiter.
 Schreiben Sie ein \python-Program, das berechnet wie lange es dauert bis die ganze Box mit Käfern gefüllt ist, basierend auf den Variablen \pythonil{box}, \pythonil{n}, \pythonil{b}, und \pythonil{r}
